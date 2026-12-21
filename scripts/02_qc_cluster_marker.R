@@ -76,7 +76,7 @@ seu <- FindNeighbors(
 
 seu <- FindClusters(
   seu,
-  resolution = 0.5
+  resolution = 1.0
 )
 
 # 9. UMAP
