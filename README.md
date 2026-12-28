@@ -21,3 +21,20 @@ This demo contains two R scripts:
    Perform quality control, normalization, dimensional reduction, clustering, UMAP visualization, marker gene analysis and immune marker visualization.
 
 ## Directory structure
+ ```text
+  scRNAseq-system-immunology-demo-2026101546/
+ ├── README.md
+ ├── .gitignore
+ ├── scripts/
+ │   ├── 01_create_seurat_object.R
+ │   └── 02_qc_cluster_marker.R
+ ├── data/
+ │   ├── raw/
+ │   └── metadata/
+ ├── results/
+ │   ├── objects/
+ │   └── tables/
+ ├── figures/
+ │   └── figure1/
+ └── docs/
+     └── analysis_notes.md
